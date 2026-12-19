@@ -1,0 +1,31 @@
+{
+  "name": "lantern-arcade",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "test": "tsx --test tests/score.test.ts",
+    "preview": "vite preview",
+    "offline": "npm run build && node scripts/offline.mjs",
+    "smoke": "node tests/browser.mjs"
+  },
+  "dependencies": {
+    "@fontsource/fredoka": "5.2.5",
+    "@fontsource/nunito": "5.2.6",
+    "lucide-vue-next": "0.468.0",
+    "pinia": "3.0.3",
+    "vue": "3.5.22"
+  },
+  "devDependencies": {
+    "@cocos/creator-types": "3.8.6",
+    "@vitejs/plugin-vue": "5.2.4",
+    "playwright-core": "1.51.1",
+    "prettier": "3.5.3",
+    "tsx": "4.20.6",
+    "typescript": "5.8.3",
+    "vite": "6.4.1",
+    "vue-tsc": "2.2.12"
+  }
+}
