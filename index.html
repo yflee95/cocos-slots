@@ -7,7 +7,9 @@
       content="width=device-width,initial-scale=1,viewport-fit=cover"
     />
     <title>Lucky Neko · Lantern Arcade</title>
-    <link rel="icon" href="./art/s4.webp" />
+    <script id="local-launch">
+      if (location.protocol === 'file:') location.replace('./Lantern-Arcade.html')
+    </script>
   </head>
   <body style="margin: 0; background: #170b2a; color: white">
     <div
@@ -22,6 +24,6 @@
       <div id="Cocos3dGameContainer"><canvas id="GameCanvas"></canvas></div>
     </div>
     <div id="app"></div>
-    <script type="module" src="/src/main.ts"></script>
+    <!-- vite-entry -->
   </body>
 </html>

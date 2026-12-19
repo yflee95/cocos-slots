@@ -5,10 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vue-tsc --noEmit && vite build",
+    "build": "vue-tsc --noEmit && vite build && node scripts/offline.mjs",
     "test": "tsx --test tests/score.test.ts",
     "preview": "vite preview",
-    "offline": "npm run build && node scripts/offline.mjs",
+    "offline": "npm run build",
     "smoke": "node tests/browser.mjs"
   },
   "dependencies": {

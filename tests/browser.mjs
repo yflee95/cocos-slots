@@ -12,6 +12,16 @@ const server = await preview({
 })
 const errors = []
 try {
+  for (const entry of ['index.html', 'dist/index.html']) {
+    const page = await browser.newPage()
+    const destination = pathToFileURL(resolve(entry, '../Lantern-Arcade.html')).href
+    await page.goto(pathToFileURL(resolve(entry)).href, { waitUntil: 'commit' })
+    await page.waitForURL(destination, { timeout: 10000 })
+    await page.click('.spin:enabled', { timeout: 10000 })
+    await page.waitForSelector('.spin:enabled', { timeout: 10000 })
+    console.log('Passed double-click launch and spin:', entry)
+    await page.close()
+  }
   for (const url of [
     'http://127.0.0.1:5193/',
     pathToFileURL(resolve('dist/Lantern-Arcade.html')).href,

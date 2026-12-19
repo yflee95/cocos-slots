@@ -6,7 +6,9 @@ Five original slot games in one responsive browser arcade. Each starts from the 
 
 ## Play
 
-Run `npm ci` and `npm run dev` with Node.js 18.18+ and npm. Open the local URL printed by Vite. For a single file you can double-click, run `npm run offline` and open `dist/Lantern-Arcade.html` in a modern browser.
+Double-click `index.html` in the downloaded repository to start all five games. To play with just one file, open `Lantern-Arcade.html` directly. Both work offline.
+
+For development, run `npm ci` and `npm run dev` with Node.js 18.18+ and npm. Open the local URL printed by Vite. Run `npm run build` to refresh the standalone game after changing the source.
 
 Choose **Games** to switch cabinets. Use **−** or **+** to change the bet and **Spin** or Space to play. The info button opens the current rules. Free rounds use the original bet and must be completed before switching games. **Auto** plays a limited number of rounds and **Stop** cancels pending spins. **Turbo** shortens the animations.
 

@@ -28,6 +28,7 @@ const boot =
   read('engine/cc.js', 'base64') +
   '"),c=>c.charCodeAt(0))],{type:"text/javascript"}));'
 const out = html
+  .replace(/<script id="local-launch">[\s\S]*?<\/script>/, '')
   .replace(/<script type="module".+?<\/script>/, '')
   .replace(/<link rel="stylesheet".+?>/, () => '<style>' + css + '</style>')
   .replace('./art/s4.webp', files['art/s4.webp'])
@@ -45,3 +46,4 @@ const out = html
     () => '<!--\n' + notices.replaceAll('-->', '-- >') + '\n--></html>',
   )
 writeFileSync('dist/Lantern-Arcade.html', out)
+writeFileSync('Lantern-Arcade.html', out)
